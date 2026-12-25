@@ -47,6 +47,7 @@ Every entry is production-grade — actively maintained and deployed on real sys
 ## Configuration and tooling
 
 - [gixy](https://github.com/dvershinin/gixy) - Static analyzer that catches alias-traversal, SSRF, host-header attacks and other NGINX config footguns.
+- [alexi.sh HTTP Security Headers Checker](https://alexi.sh/tools/http-security-headers) - Online checker that fetches a site's live response headers, grades CSP, HSTS and the other security headers, and prints the matching NGINX add_header ... always line for each missing or weak one.
 - [crossplane](https://github.com/dvershinin/crossplane) - Convert NGINX configs to and from JSON, fork of the NGINX Amplify tool with fixes.
 - [gixy-jetbrains](https://github.com/GetPageSpeed/gixy-jetbrains) - JetBrains IDE plugin surfacing gixy findings inline.
 - [nginx-honeypot](https://github.com/dvershinin/nginx-honeypot) - Run an NGINX honeypot to capture and study attacker behaviour.
